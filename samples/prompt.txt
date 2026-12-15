@@ -1,0 +1,13 @@
+
+[角色/巡夜人]
+rain_style, (rain_style:1.05), old_mira, (black hair:1.2), 银发, blue eyes, green eyes, school uniform, armor
+[角色/搭档]
+brown hair, red eyes, raincoat
+[场景]
+night street, neon reflections, light rain
+[镜头]
+35mm, close-up
+[材质]
+wet leather, metallic texture
+[负向]
+watermark, lowres, 蓝眼, motion blur

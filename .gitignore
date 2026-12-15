@@ -1,0 +1,11 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+results/
+workflow_params.csv
+workflow_params.md
+prompt_report.md
+log_report.md
+!samples/expected/*.csv
+!samples/expected/*.md

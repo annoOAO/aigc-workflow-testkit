@@ -1,0 +1,9 @@
+﻿workflow,node,sampler_node,ckpt,lora,positive,negative,width,height,steps,cfg,sampler,scheduler,denoise,seed,start_at_step,end_at_step,upscale_before,upscale_after
+workflow_api.json,7,KSampler,demo/turbo.safetensors,"rain_style.safetensors (model=0.7, clip=0.65) → coat_detail.safetensors (model=0.35, clip=0.3)","rain_style, black hair, blue eyes, raincoat,
+night street | neon reflections","lowres, watermark, oversaturated",640,896,8,2,euler,normal,1,271828,,,,"8 LatentUpscale (upscale_method=bislerp, width=768, height=1088)"
+workflow_api.json,9,KSampler,demo/turbo.safetensors,"rain_style.safetensors (model=0.7, clip=0.65) → coat_detail.safetensors (model=0.35, clip=0.3)","rain_style, black hair, blue eyes, raincoat,
+night street | neon reflections","lowres, watermark, oversaturated",768,1088,12,2,euler,normal,0.22,271828,,,"8 LatentUpscale (upscale_method=bislerp, width=768, height=1088)",12 ImageUpscaleWithModel (model_name=4x-UltraSharp.pth)
+workflow_editor.json,7,KSampler,demo/turbo.safetensors,"rain_style.safetensors (model=0.7, clip=0.65) → coat_detail.safetensors (model=0.5, clip=0.3)","rain_style, black hair, blue eyes, raincoat,
+night street | neon reflections","lowres, watermark, oversaturated",640,896,8,2,euler,normal,1,271828,,,,"8 LatentUpscale (upscale_method=bicubic, width=768, height=1088)"
+workflow_editor.json,9,KSampler,demo/turbo.safetensors,"rain_style.safetensors (model=0.7, clip=0.65) → coat_detail.safetensors (model=0.5, clip=0.3)","rain_style, black hair, blue eyes, raincoat,
+night street | neon reflections","lowres, watermark, oversaturated",768,1088,14,2,euler,normal,0.3,271828,,,"8 LatentUpscale (upscale_method=bicubic, width=768, height=1088)",12 ImageUpscaleWithModel (model_name=4x-UltraSharp.pth)
